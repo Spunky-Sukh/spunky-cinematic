@@ -1,0 +1,4 @@
+{
+  "redirects": [{ "source": "/", "destination": "/spunky-cinematic/", "permanent": false }],
+  "rewrites": [{ "source": "/spunky-cinematic/:path*", "destination": "/:path*" }]
+}

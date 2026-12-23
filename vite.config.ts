@@ -5,6 +5,8 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+  // Served under https://spunky-sukh.in/spunky-cinematic (see vercel.json)
+  base: '/spunky-cinematic/',
   plugins: [
     react(),
     babel({ presets: [reactCompilerPreset()] }),
